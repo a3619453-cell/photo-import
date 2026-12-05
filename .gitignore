@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+dist/
+*.user
+/empty.png
+/gallery.png
+/narrow.png
+
+/range.png
+/range-wide.png
+/scope.png
+/History.png
+/ShowDetails.png
+/PreviewPhoto.png
+/Error.png
